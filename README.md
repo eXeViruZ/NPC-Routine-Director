@@ -77,4 +77,6 @@ This repository contains documentation only. NPC Routine Director itself is lice
 
 The playable demo and the Smart Objects Kit on the Releases page are free downloads with their own terms (`README.txt` of the demo, `LICENSE.md` of the kit).
 
+Publisher: Tom Leon Vincent Hanke (Hanke Interactive). Business contact: see the seller page on Fab, <https://www.fab.com/sellers/Hanke%20Interactive/about>.
+
 Copyright (c) 2026 Tom Leon Vincent Hanke (Hanke Interactive). All rights reserved.
