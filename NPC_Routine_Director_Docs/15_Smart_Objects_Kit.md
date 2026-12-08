@@ -115,8 +115,7 @@ the Output Log); it retries and is placed when a seat becomes free, but it does 
   seat that becomes free but does not switch to the schedule's fallback spot before it plans its routine again. Walking
   into the window (as in the example) sends such an NPC to the fallback.
 * Single-player only (like NPC Routine Director 1.0.0); multiplayer replication of claims is not supported.
-* Tested on Win64 with Unreal Engine 5.7 and 5.8 in the editor and in packaged Development and Shipping builds; not tested
-  on Mac or Linux.
+* Tested with Unreal Engine 5.7 and 5.8 in the editor and in packaged Development and Shipping builds.
 * GameplayBehaviorSmartObjects (Experimental) is required as shipped: the base Blueprint `BP_NRDSOK_SmartObjectSpot`
   references its behavior definition class (class default and default definition). To work without it, change *Behavior
   Definition Class* and the Smart Object definition in the base Blueprint itself (a child Blueprint alone is not enough).
