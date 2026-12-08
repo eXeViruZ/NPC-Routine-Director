@@ -136,7 +136,7 @@ envelope. Time that passed while the demo was open is not undone.
 ### Credits
 
 Demo art: Kenney (www.kenney.nl), CC0 - Fantasy Town Kit 2.0, Mini Characters 2.0, Nature Kit. Details:
-`THIRD_PARTY_NOTICES.md` in this folder.
+the third-party notices below.
 
 ## Third-party notices
 

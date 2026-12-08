@@ -1,6 +1,6 @@
 # Smart Objects Kit
 
-> NPC Routine Director 1.0.0 · Unreal Engine 5.7 and 5.8 · This page is part of the documentation that also ships inside the plugin (`README.md` of the Smart Objects Kit example project).
+> NPC Routine Director 1.0.0 · Unreal Engine 5.7 and 5.8 · This page reproduces the `README.md` of the Smart Objects Kit example project, a separate download that is not part of the plugin.
 
 A Blueprint-only integration kit that connects **NPC Routine Director** Routine Spots to Unreal Engine **Smart Objects**.
 NPCs that perform a scheduled activity at a kit actor claim a real Smart Object slot, walk to it, face it, occupy it while
@@ -8,7 +8,7 @@ the activity runs and release it when they leave. The kit needs no C++ and no co
 itself has no Smart Objects dependency: you only enable Smart Objects in projects that use this kit.
 
 The kit is a free example project for customers of NPC Routine Director. It contains no part of NPC Routine Director:
-install the plugin from Fab first (see *Installing*). See `LICENSE.md` for the terms of use.
+install the plugin from Fab first (see *Installing*). See `LICENSE.md` in the example project for the terms of use.
 
 ## Requirements
 
