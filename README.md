@@ -53,8 +53,8 @@ The same documentation ships inside the plugin (`Docs` folder), with the same se
 
 ## Playable Demo and Smart Objects Kit
 
-- **Playable demo (Windows):** a packaged build of the Routine Village demo, to try the plugin without Unreal Engine: [[DEMO_DOWNLOAD_URL – unpublished]].
-- **Smart Objects Kit:** a separate, free Blueprint example project for NPC Routine Director customers that connects Routine Spots to Unreal Engine Smart Objects; available through the plugin's Fab page. See [15 — Smart Objects Kit](NPC_Routine_Director_Docs/15_Smart_Objects_Kit.md).
+- **Playable demo (Windows):** a free packaged build of the Routine Village demo, to try the plugin without Unreal Engine: [Playable Demo 1.0.0](https://github.com/eXeViruZ/NPC-Routine-Director/releases/tag/demo-1.0.0) (Releases page of this repository; terms in the archive's `README.txt`).
+- **Smart Objects Kit:** a separate, free Blueprint example project for NPC Routine Director customers that connects Routine Spots to Unreal Engine Smart Objects; available through the plugin's Fab page ([Smart Objects Kit 1.0.0](https://github.com/eXeViruZ/NPC-Routine-Director/releases/tag/smart-objects-kit-1.0.0) on the Releases page of this repository; terms in the kit's `LICENSE.md`). See [15 — Smart Objects Kit](NPC_Routine_Director_Docs/15_Smart_Objects_Kit.md).
 
 ## Good to Know
 
@@ -67,7 +67,6 @@ The same documentation ships inside the plugin (`Docs` folder), with the same se
 ## Support
 
 - **Discord (primary channel for support, bug reports and feature requests):** <https://discord.gg/vgpmnN6nCR>
-- **Email:** [Tom.Hanke.Official@web.de](mailto:Tom.Hanke.Official@web.de)
 - **Hanke Interactive on Fab:** <https://www.fab.com/sellers/Hanke%20Interactive>
 
 When you report a problem, include the Unreal Engine version, the plugin version (1.0.0), the Output Log lines of `LogHINRD` and `LogHINRDStateTree` and, if possible, the NPC Inspector's diagnostics for the affected NPC.
@@ -76,4 +75,6 @@ When you report a problem, include the Unreal Engine version, the plugin version
 
 This repository contains documentation only. NPC Routine Director itself is licensed through Fab under the Fab Standard License. The demo art in the plugin is by Kenney (www.kenney.nl) and released under CC0; see the [third-party notices](NPC_Routine_Director_Docs/12_Demo_Walkthrough.md#third-party-notices).
 
-Copyright (c) 2026 Hanke Unreal Tools. All Rights Reserved.
+The playable demo and the Smart Objects Kit on the Releases page are free downloads with their own terms (`README.txt` of the demo, `LICENSE.md` of the kit).
+
+Copyright (c) 2026 Tom Leon Vincent Hanke (Hanke Interactive). All rights reserved.

@@ -76,7 +76,6 @@ Back to the [README](../README.md).
 ## Support
 
 - **Discord (primary channel for support, bug reports and feature requests):** <https://discord.gg/vgpmnN6nCR>
-- **Email:** [Tom.Hanke.Official@web.de](mailto:Tom.Hanke.Official@web.de)
 - **Hanke Interactive on Fab:** <https://www.fab.com/sellers/Hanke%20Interactive>
 
 What to include in a report is listed in [09 — Support](09_Troubleshooting_And_Limitations.md#19-support).
