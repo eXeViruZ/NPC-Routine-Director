@@ -4,6 +4,8 @@ NPC Routine Director gives every NPC in your Unreal Engine game a persistent dai
 
 Version: 1.0.0 · Unreal Engine: 5.7 and 5.8 · Plugin Type: Editor + Runtime (C++ code plugin with full source) · Required Engine Plugins: StateTree, GameplayStateTree (enabled with the plugin) · Supported Platforms: Win64, Mac, Linux · Network: single-player (standalone)
 
+**[Get NPC Routine Director on Fab](https://www.fab.com/listings/68a57665-b4bb-432e-bdb3-92860b4ded03)** · [Free playable demo (Windows)](https://github.com/eXeViruZ/NPC-Routine-Director/releases/tag/demo-1.0.0) · [Discord](https://discord.gg/vgpmnN6nCR)
+
 ## Key Features
 
 - **Schedule Studio** – edit NPC Schedule assets on a timeline, with a searchable entries list, details, validation, schedule analysis and a seven-day preview. Every edit is one undo step.
@@ -30,7 +32,7 @@ Version: 1.0.0 · Unreal Engine: 5.7 and 5.8 · Plugin Type: Editor + Runtime (C
 
 ## Quick Start
 
-1. Install the plugin from your Fab library for Unreal Engine 5.7 or 5.8, enable it in **Edit → Plugins** and restart the editor.
+1. Get [NPC Routine Director on Fab](https://www.fab.com/listings/68a57665-b4bb-432e-bdb3-92860b4ded03), then install the plugin from your Fab library for Unreal Engine 5.7 or 5.8, enable it in **Edit → Plugins** and restart the editor.
 2. In the Content Browser, create an **NPC Activity**, an **NPC Schedule** and an **NPC Routine Profile** (**Add → Artificial Intelligence → NPC Routine**).
 3. Add a **Routine Spot** component to an actor and add a schedule entry for that spot in the **Schedule Studio**.
 4. Add the **NPC Routine** component to an AI-controlled Character and set its **Profile** – or use **Make NPC...** on the Character.
