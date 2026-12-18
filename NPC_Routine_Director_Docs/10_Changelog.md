@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.0.1
+
+### Added
+- Unreal Engine 5.9 support (tested with Unreal Engine 5.9.0).
+
+### Fixed
+- The built-in routine clock kept running while the game was paused.
+- With External Move Policy set to "Warn", a patrol could stop for good after another system took over the NPC's move. The routine now issues its move again after the navigation retry delay.
+- Build World Manifest could crash the editor when an unsaved asset of another type already used the manifest's path. It now reports the conflict and stops.
+
+### Changed
+- Clearer wording for two settings tooltips and the SCH.013 schedule warning.
+- Documentation: added notes on moving or instancing levels, streaming sublevels, World Partition with Level Instances, and resetting routines for a new game.
+
+### Compatibility
+- Unreal Engine 5.7, 5.8 and 5.9 (the same features on all three).
+- Platforms: Win64, Mac, Linux.
+
 ## 1.0.0 – Initial release
 
 NPC Routine Director gives NPCs weekly routines that keep running while they are off-screen, catch up exactly after time skips and continue after a save is loaded, with World Partition support, runtime lifecycle control, native StateTree integration and editor tools to author, preview and validate routines. For single-player games in Unreal Engine 5.7 and 5.8.

@@ -1,13 +1,13 @@
 # Schedules and the Schedule Studio
 
-> NPC Routine Director 1.0.0 · Unreal Engine 5.7 and 5.8 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
+> NPC Routine Director 1.0.1 · Unreal Engine 5.7, 5.8 and 5.9 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
 
 ## 3. Schedules
 
 - **Entries**: weekday mask (Mon..Sun), **Start Minute** (0-1439), **Duration Minutes** (1-1440, may pass midnight),
   **Priority** (higher wins when entries overlap), **Activity**, **Location**, optional **Fact Conditions** (World
   Facts, section [8a](07_Time_Simulation_And_External_Clocks.md#8a-world-facts-and-gameplay-queries)), **Display Name**.
-- **Live Conditions** are not supported in 1.0.0 and are not shown in the editor. An entry that still carries live
+- **Live Conditions** are not supported in 1.0.1 and are not shown in the editor. An entry that still carries live
   conditions (data created by code) is never selected; Data Validation and the Studio report it as the error
   `HINRD.SCH.017`. Use Fact Conditions for conditions that depend on the game.
 - **Location kinds**: **Spot** (one Routine Spot), **Spot Tag Query** (any Routine Spot whose tags match; the choice is

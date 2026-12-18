@@ -1,6 +1,6 @@
 # Installation and Requirements
 
-> NPC Routine Director 1.0.0 · Unreal Engine 5.7 and 5.8 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
+> NPC Routine Director 1.0.1 · Unreal Engine 5.7, 5.8 and 5.9 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
 
 ## 1. Installation and requirements
 
@@ -8,7 +8,7 @@ Fab delivers the plugin compiled for the Unreal Engine version you select; the d
 folder. The source archive that is uploaded to Fab itself does not contain `Binaries`: Fab builds them for each engine
 version.
 1. **Install from Fab (recommended).** In the Epic Games Launcher, install NPC Routine Director for your engine version
-   (Unreal Engine 5.7 or 5.8) from your Fab library into your engine installation. It is installed as an **Engine plugin** inside that engine's
+   (Unreal Engine 5.7, 5.8 or 5.9) from your Fab library into your engine installation. It is installed as an **Engine plugin** inside that engine's
    `Engine/Plugins` folder (the Epic Games Launcher chooses the subfolder; it can differ between launcher versions) and
    is available to every project of that engine; you enable it per project. You do not need the folder path:
    **Edit > Plugins** finds the plugin wherever it is installed.
@@ -31,16 +31,17 @@ version.
 6. **Project Settings > Plugins > NPC Routine Director** shows the settings (section [16](13_Project_Settings_Reference.md#16-performance-settings)).
 
 Requirements:
-- Unreal Engine 5.7 or 5.8 (the same features on both). Platforms: Win64, Mac, Linux.
+- Unreal Engine 5.7, 5.8 or 5.9 (the same features on all three). Platforms: Win64, Mac, Linux.
 - The engine plugins **StateTree** and **GameplayStateTree** are enabled together with NPC Routine Director (required).
-  StateTree in turn enables **PropertyBindingUtils** (marked **Beta** by Epic in Unreal Engine 5.7 and 5.8),
-  **PropertyAccessEditor** and **GameplayInsights**.
+  StateTree in turn enables **PropertyBindingUtils** (marked **Beta** by Epic in Unreal Engine 5.7, 5.8 and 5.9),
+  **PropertyAccessEditor** and **GameplayInsights**. In Unreal Engine 5.9, GameplayInsights also enables **DebugDraw**
+  and **SlateIM** (both marked **Experimental** by Epic) and **UdpMessaging**.
 - Only projects that use the Smart Objects Kit (section [11](14_AI_Integration_StateTree_And_Smart_Objects.md#11-interruptions-and-ai-integration)) also need the engine plugins **SmartObjects** (it enables
-  **WorldConditions** - marked **Experimental** by Epic in Unreal Engine 5.7 and 5.8 -, **TargetingSystem** - **Beta** -,
+  **WorldConditions** - marked **Experimental** by Epic in Unreal Engine 5.7, 5.8 and 5.9 -, **TargetingSystem** - **Beta** -,
   **GameplayAbilities** - which enables **DataRegistry**, **Beta** -, **PropertyAccessEditor** and
   **PropertyBindingUtils**) and **GameplayBehaviorSmartObjects**
   (marked **Experimental**; it enables **GameplayBehaviors**, **Beta**). NPC Routine Director itself does not use them.
-- Single-player games (standalone). Multiplayer replication is not part of 1.0.0 (section [17](09_Troubleshooting_And_Limitations.md#17-known-limitations)).
+- Single-player games (standalone). Multiplayer replication is not part of 1.0.1 (section [17](09_Troubleshooting_And_Limitations.md#17-known-limitations)).
 - A NavMesh where NPCs walk (section [7](05_NPC_Components_And_Routine_Spots.md#7-navigation)); Characters or pawns possessed by an AI controller.
 
 ---

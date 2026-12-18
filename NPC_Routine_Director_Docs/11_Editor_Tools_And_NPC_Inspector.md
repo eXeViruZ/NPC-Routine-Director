@@ -1,6 +1,6 @@
 # Editor Tools and NPC Inspector
 
-> NPC Routine Director 1.0.0 · Unreal Engine 5.7 and 5.8 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
+> NPC Routine Director 1.0.1 · Unreal Engine 5.7, 5.8 and 5.9 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
 
 ## 12. Editor tools and toolbar
 

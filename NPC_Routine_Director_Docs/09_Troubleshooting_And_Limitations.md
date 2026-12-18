@@ -1,6 +1,6 @@
 # Troubleshooting, Known Limitations and Support
 
-> NPC Routine Director 1.0.0 · Unreal Engine 5.7 and 5.8 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
+> NPC Routine Director 1.0.1 · Unreal Engine 5.7, 5.8 and 5.9 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
 
 ## 15. Troubleshooting
 
@@ -24,7 +24,7 @@
 | NPC disappears at a door | its activity uses **Go Inside** (section [10a](04_Activities_Calendars_Profiles.md#10a-go-inside)); it comes out when the activity ends |
 | An NPC spawned by your code starts its routine from scratch every time | no Persistent Identity Key (diagnostic `RuntimeIdentityGenerated`, section [8e](05_NPC_Components_And_Routine_Spots.md#8e-npcs-spawned-at-runtime-stable-identity)) |
 | Actor with a Persistent Identity Key stays inactive, `IdentityConflict` | the key belongs to an NPC of another map; keys must be unique in your game |
-| Validation error `HINRD.SCH.017` | the entry carries Live Conditions, which 1.0.0 does not support; delete the entry and create it again (section [3](03_Schedule_Studio.md#3-schedules)) |
+| Validation error `HINRD.SCH.017` | the entry carries Live Conditions, which 1.0.1 does not support; delete the entry and create it again (section [3](03_Schedule_Studio.md#3-schedules)) |
 | StateTree task **Execute Daily Routine** fails at once | the NPC's profile must use Brain Mode `Brain Hosted`; the tree's Actor context must be the NPC pawn or its AI controller |
 | Behavior Tree task **Run Routine Activity** fails at once, `HostRefused` | the NPC's profile must use Brain Mode `Brain Hosted` |
 | An activity with **Run Behavior Tree** fails at once, `BehaviorTreeRefused` | the profile must use Brain Mode `Routine Driven` and the AI controller's brain must be a Behavior Tree (or none) |
@@ -43,13 +43,16 @@
 
 ## 17. Known limitations
 
-- Single-player only: multiplayer replication of NPC state is not part of 1.0.0.
+- Single-player only: multiplayer replication of NPC state is not part of 1.0.1.
 - No native Smart Objects module: Smart Objects are connected through the reservation provider (the Smart Objects Kit
   is a Blueprint implementation, section [11](14_AI_Integration_StateTree_And_Smart_Objects.md#11-interruptions-and-ai-integration)). Smart Object claims exist only for embodied NPCs and are never saved.
 - StateTree: routine events reach a tree on its next tick. When gameplay destroys a pawn whose AI controller runs a
   StateTree, the engine logs "Context Requirements in UStateTreeComponent::StopLogic failed" (engine behaviour; the
   plugin's own despawns stop the brain first).
-- StateTree requires the engine plugin PropertyBindingUtils, which Epic marks Beta in Unreal Engine 5.7 and 5.8.
+- StateTree requires the engine plugin PropertyBindingUtils, which Epic marks Beta in Unreal Engine 5.7, 5.8 and 5.9.
+- In World Partition maps, Routine Spots inside Level Instances are not collected by **Build World Manifest**: place the
+  spots directly in the map.
+- There is no call that resets a running simulation for a new game within the same game session.
 - No local avoidance between routine NPCs: wide characters can block each other at multi-slot spots (section [5](05_NPC_Components_And_Routine_Spots.md#5-routine-spots)).
 - No Live Conditions (present-time-only conditions such as "player is nearby"): use Fact Conditions (section [3](03_Schedule_Studio.md#3-schedules)).
 - World-partitioned (dynamic) navmesh and Data Layer driven NPC setups are not covered by our tests; the recommended
@@ -98,7 +101,7 @@
 
 - Discord (community and support): <https://discord.gg/vgpmnN6nCR>
 - Hanke Interactive on Fab: <https://www.fab.com/sellers/Hanke%20Interactive>
-When you report a problem, include the Unreal Engine version, the plugin version (1.0.0), the Output Log lines of
+When you report a problem, include the Unreal Engine version, the plugin version (1.0.1), the Output Log lines of
 `LogHINRD` and `LogHINRDStateTree` and, if possible, the NPC Inspector's diagnostics for the affected NPC.
 
 ---

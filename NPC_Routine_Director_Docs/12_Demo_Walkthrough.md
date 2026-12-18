@@ -1,6 +1,6 @@
 # Demo Walkthrough
 
-> NPC Routine Director 1.0.0 · Unreal Engine 5.7 and 5.8 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
+> NPC Routine Director 1.0.1 · Unreal Engine 5.7, 5.8 and 5.9 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
 
 ## 18. Shipped demo
 
@@ -160,7 +160,7 @@ Everything else in the demo (Blueprints, materials and material instances, activ
 layout, the StateTree asset `Demo/StateTree/ST_NRD_DemoVillager` and the World Manifest) is original Hanke Interactive
 content. The demo references a few engine assets
 (basic shapes, default textures, the volumetric cloud material) without copying them, engine plugins that are enabled
-by default in Unreal Engine 5.7 and 5.8, and the engine plugins StateTree and GameplayStateTree, which the plugin
+by default in Unreal Engine 5.7, 5.8 and 5.9, and the engine plugins StateTree and GameplayStateTree, which the plugin
 enables itself. No other third-party content and no Fab marketplace content is included.
 
 ---

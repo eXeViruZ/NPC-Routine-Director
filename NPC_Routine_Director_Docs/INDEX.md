@@ -1,6 +1,6 @@
 # NPC Routine Director — Documentation Index
 
-**Product:** NPC Routine Director · **Version:** 1.0.0 · **Unreal Engine:** 5.7 and 5.8 · **Plugin Type:** Editor + Runtime (C++ code plugin)
+**Product:** NPC Routine Director · **Version:** 1.0.1 · **Unreal Engine:** 5.7, 5.8 and 5.9 · **Plugin Type:** Editor + Runtime (C++ code plugin)
 
 This documentation takes you from installing NPC Routine Director to your first NPC with a working routine, and then serves as the reference for schedules, Routine Spots, time and catch-up, save/load, the NPC lifecycle, World Partition, AI integration, the editor tools and the runtime API. It is the same text as the documentation inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`), split into pages; the section numbers are the same in both.
 
@@ -18,7 +18,7 @@ Back to the [README](../README.md).
 | 06 | [World Manifest and World Partition](06_World_Manifest_And_World_Partition.md) | 6 | Building the World Manifest, automatic cooking, Check Packaging Readiness, unloaded cells, Level Instances, embodiment distance |
 | 07 | [Time, World Facts and the Off-Screen Simulation](07_Time_Simulation_And_External_Clocks.md) | 8, 8a, 8b | Game clock and time nodes, your own clock as a time source, Apply External Time Jump, World Facts, status queries, how current an NPC is |
 | 08 | [NPC Map, Events, Lifecycle and Save/Load](08_Save_Load_And_Runtime_API.md) | 8c, 8d, 9 | NPC map entries, events, integration hooks, Retire / Restore / Set NPC Profile, destruction policies, Export State / Import State |
-| 09 | [Troubleshooting, Known Limitations and Support](09_Troubleshooting_And_Limitations.md) | 15, 17, 19 | Symptoms and checks, product limitations of 1.0.0, what to include in a bug report |
+| 09 | [Troubleshooting, Known Limitations and Support](09_Troubleshooting_And_Limitations.md) | 15, 17, 19 | Symptoms and checks, product limitations of 1.0.1, what to include in a bug report |
 | 10 | [Changelog](10_Changelog.md) | – | Customer changelog of version 1.0.0 |
 | 11 | [Editor Tools and NPC Inspector](11_Editor_Tools_And_NPC_Inspector.md) | 12, 12a, 12b, 12c, 14 | Toolbar entry and menus, Routine Time Scrubber, Validate World, Make NPC, NPC Inspector, development-build diagnostics |
 | 12 | [Demo Walkthrough](12_Demo_Walkthrough.md) | 18 | The Routine Village demo: keys, the seventeen examples, demo limits, using the demo content, third-party notices |
@@ -62,8 +62,8 @@ Back to the [README](../README.md).
 | Item | Value |
 |---|---|
 | Product | NPC Routine Director by Hanke Interactive |
-| Version | 1.0.0 |
-| Unreal Engine | 5.7 and 5.8 (the same features on both) |
+| Version | 1.0.1 |
+| Unreal Engine | 5.7, 5.8 and 5.9 (the same features on all three) |
 | Plugin type | Editor + Runtime C++ code plugin with full source: `HINRDCore` (runtime), `HINRDStateTree` (runtime), `HINRDEditor` (editor) |
 | Required engine plugins | StateTree and GameplayStateTree, enabled with the plugin (StateTree enables PropertyBindingUtils, marked Beta by Epic) |
 | Supported platforms | Win64, Mac, Linux |

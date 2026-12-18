@@ -2,7 +2,7 @@
 
 NPC Routine Director gives every NPC in your Unreal Engine game a persistent daily and weekly routine that keeps running while the NPC is far away, in an unloaded World Partition cell, or across save and load. A virtual simulation decides where each NPC is and what it does; when the player comes near, the NPC is embodied as a pawn that walks there and performs the activity. Time can be skipped by hours, days or weeks; when an NPC is evaluated, it is exactly where its schedule says, never at a guessed place.
 
-Version: 1.0.0 · Unreal Engine: 5.7 and 5.8 · Plugin Type: Editor + Runtime (C++ code plugin with full source) · Required Engine Plugins: StateTree, GameplayStateTree (enabled with the plugin) · Supported Platforms: Win64, Mac, Linux · Network: single-player (standalone)
+Version: 1.0.1 · Unreal Engine: 5.7, 5.8 and 5.9 · Plugin Type: Editor + Runtime (C++ code plugin with full source) · Required Engine Plugins: StateTree, GameplayStateTree (enabled with the plugin) · Supported Platforms: Win64, Mac, Linux · Network: single-player (standalone)
 
 **[Get NPC Routine Director on Fab](https://www.fab.com/listings/68a57665-b4bb-432e-bdb3-92860b4ded03)** · [Free playable demo (Windows)](https://github.com/eXeViruZ/NPC-Routine-Director/releases/tag/demo-1.0.0) · [Discord](https://discord.gg/vgpmnN6nCR)
 
@@ -23,8 +23,8 @@ Version: 1.0.0 · Unreal Engine: 5.7 and 5.8 · Plugin Type: Editor + Runtime (C
 
 ## Requirements
 
-- Unreal Engine 5.7 or 5.8 (the same features on both).
-- The engine plugins **StateTree** and **GameplayStateTree** are enabled together with NPC Routine Director. StateTree in turn enables **PropertyBindingUtils**, which Epic marks **Beta** in Unreal Engine 5.7 and 5.8.
+- Unreal Engine 5.7, 5.8 or 5.9 (the same features on all three).
+- The engine plugins **StateTree** and **GameplayStateTree** are enabled together with NPC Routine Director. StateTree in turn enables **PropertyBindingUtils**, which Epic marks **Beta** in Unreal Engine 5.7, 5.8 and 5.9.
 - Single-player (standalone) games.
 - A NavMesh where NPCs walk.
 - Characters or pawns possessed by an AI controller.
@@ -32,7 +32,7 @@ Version: 1.0.0 · Unreal Engine: 5.7 and 5.8 · Plugin Type: Editor + Runtime (C
 
 ## Quick Start
 
-1. Get [NPC Routine Director on Fab](https://www.fab.com/listings/68a57665-b4bb-432e-bdb3-92860b4ded03), then install the plugin from your Fab library for Unreal Engine 5.7 or 5.8, enable it in **Edit → Plugins** and restart the editor.
+1. Get [NPC Routine Director on Fab](https://www.fab.com/listings/68a57665-b4bb-432e-bdb3-92860b4ded03), then install the plugin from your Fab library for Unreal Engine 5.7, 5.8 or 5.9, enable it in **Edit → Plugins** and restart the editor.
 2. In the Content Browser, create an **NPC Activity**, an **NPC Schedule** and an **NPC Routine Profile** (**Add → Artificial Intelligence → NPC Routine**).
 3. Add a **Routine Spot** component to an actor and add a schedule entry for that spot in the **Schedule Studio**.
 4. Add the **NPC Routine** component to an AI-controlled Character and set its **Profile** – or use **Make NPC...** on the Character.
@@ -48,7 +48,7 @@ The full walkthrough is in [02 — Quick Start](NPC_Routine_Director_Docs/02_Qui
 | [01 — Installation](NPC_Routine_Director_Docs/01_Installation.md) | Requirements, installing from Fab, Engine plugin and project plugin |
 | [02 — Quick Start](NPC_Routine_Director_Docs/02_Quick_Start.md) | Your first NPC with a working routine in about 10 minutes |
 | [14 — AI Integration](NPC_Routine_Director_Docs/14_AI_Integration_StateTree_And_Smart_Objects.md) | Interruptions, control lease, Behavior Tree, StateTree, Smart Objects |
-| [09 — Troubleshooting and Known Limitations](NPC_Routine_Director_Docs/09_Troubleshooting_And_Limitations.md) | Symptoms and what to check; product boundaries of 1.0.0 |
+| [09 — Troubleshooting and Known Limitations](NPC_Routine_Director_Docs/09_Troubleshooting_And_Limitations.md) | Symptoms and what to check; product boundaries of 1.0.1 |
 | [10 — Changelog](NPC_Routine_Director_Docs/10_Changelog.md) | Version history |
 
 The same documentation ships inside the plugin (`Docs` folder), with the same section numbers.
@@ -60,7 +60,7 @@ The same documentation ships inside the plugin (`Docs` folder), with the same se
 
 ## Good to Know
 
-- **Single-player only:** multiplayer replication of NPC state is not part of 1.0.0.
+- **Single-player only:** multiplayer replication of NPC state is not part of 1.0.1.
 - **Smart Objects** are connected through the reservation provider interface; NPC Routine Director itself has no Smart Objects dependency.
 - **Navigation:** walking NPCs need a NavMesh covering every spot and route. NPCs have no local avoidance between each other.
 - **Packaging:** World Manifests are cooked with their maps without any setup; the shipped demo can be kept out of your packaged game with **Directories to never cook**.
@@ -71,7 +71,7 @@ The same documentation ships inside the plugin (`Docs` folder), with the same se
 - **Discord (primary channel for support, bug reports and feature requests):** <https://discord.gg/vgpmnN6nCR>
 - **Hanke Interactive on Fab:** <https://www.fab.com/sellers/Hanke%20Interactive>
 
-When you report a problem, include the Unreal Engine version, the plugin version (1.0.0), the Output Log lines of `LogHINRD` and `LogHINRDStateTree` and, if possible, the NPC Inspector's diagnostics for the affected NPC.
+When you report a problem, include the Unreal Engine version, the plugin version (1.0.1), the Output Log lines of `LogHINRD` and `LogHINRDStateTree` and, if possible, the NPC Inspector's diagnostics for the affected NPC.
 
 ## License and Copyright
 

@@ -1,6 +1,6 @@
 # World Manifest and World Partition
 
-> NPC Routine Director 1.0.0 · Unreal Engine 5.7 and 5.8 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
+> NPC Routine Director 1.0.1 · Unreal Engine 5.7, 5.8 and 5.9 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
 
 ## 6. World Manifest and World Partition
 
@@ -14,6 +14,8 @@
   streaming cells) is cooked. No `DefaultGame.ini` edit and no Asset Manager entry are needed, and your project's cook
   settings are not changed. Manifests of maps you do not package are not cooked; the shipped demo's manifest is only
   cooked when you package the demo map.
+- Maps with streaming sublevels: if you cook an explicit list of maps, keep at least one Routine Spot, NPC or spawner of
+  the map in its persistent level, so that the manifest is part of the cook.
   - **Check before packaging:** toolbar menu > **Check Packaging Readiness** (same as the console command
     `HINRD.CheckPackaging`; editor only, read-only). It lists every manifest with its map and reports errors (manifest
     without a map key, several manifests for one map) and warnings (map renamed or deleted, manifest build issues,

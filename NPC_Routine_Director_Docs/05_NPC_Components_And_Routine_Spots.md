@@ -1,6 +1,6 @@
 # Routine Spots, Navigation and NPC Identity
 
-> NPC Routine Director 1.0.0 · Unreal Engine 5.7 and 5.8 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
+> NPC Routine Director 1.0.1 · Unreal Engine 5.7, 5.8 and 5.9 · This page is part of the documentation that also ships inside the plugin (`Docs/NPC_Routine_Director_Documentation.md`); section numbers are the same in both.
 
 ## 5. Routine Spots
 
@@ -11,7 +11,9 @@
   (`#a1b2c3`). Buttons: **use selected** (the Routine Spot of the actor selected in the level) and **browse** (select and
   frame the spot in the open level). A reference that is in neither source shows a warning (**Unknown spot #...**) with
   the fix; the stored id is never changed silently. Only the stable id is stored, so renaming the spot's actor does not
-  break references; deleting the spot does (the warning shows it).
+  break references; deleting the spot does (the warning shows it). **Move Selected Actors to Level** and **Create Level
+  Instance** from already placed actors give the moved actors new ids (the engine moves them as copy and paste): pick the
+  spots again afterwards, rebuild the manifests, and give NPCs that must keep their saved state a Persistent Identity Key.
 - Capacity > 1 creates slots in rings of six around the spot. Ring spacing = **Spot Slot Spacing** (Project Settings,
   default **180 cm**) or the spot's override. 180 cm suits capsule radii up to about 42 cm. NPCs have no local avoidance,
   so wide characters can block each other at multi-slot spots: for them use smaller capacities, a larger spacing or
